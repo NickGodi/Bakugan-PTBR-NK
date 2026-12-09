@@ -1,6 +1,6 @@
 # Bakugan: Battle Brawlers | PT-BR NK 🇧🇷
 
-Tradução de fãs para o [port nativo do Mauryln](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp). São **1.993 trechos de texto** traduzidos. As vozes e alguns textos gravados nas imagens e nos vídeos continuam no original.
+Tradução de fãs para o [port nativo de PS3](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp). São **1.993 trechos de texto** traduzidos. As vozes e alguns textos gravados nas imagens e nos vídeos continuam no original.
 
 ## Como jogar no Windows
 
@@ -13,4 +13,4 @@ Windows 10/11 de 64 bits, DirectX 12, conexão e cerca de 3 GB livres além da I
 
 O pacote de texturas HD é opcional e fica no [projeto de mods do port](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods).
 
-**Créditos:** Nick, adaptação ao port de PS3 e revisão; AsaGeki, tradução de base ([licença](LICENCA-AsaGeki.txt)); Mauryln e equipe, port nativo. Projeto de fãs, não oficial.
+Projeto de fãs, não oficial. [Licença da tradução-base](LICENCA-AsaGeki.txt).
