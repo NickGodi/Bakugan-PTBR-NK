@@ -13,4 +13,4 @@ Windows 10/11 de 64 bits, DirectX 12, conexão e cerca de 3 GB livres além da I
 
 O pacote de texturas HD é opcional e fica no [projeto de mods do port](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods).
 
-Projeto de fãs, não oficial. [Licença da tradução-base](LICENCA-AsaGeki.txt).
+Projeto de fãs, não oficial.
