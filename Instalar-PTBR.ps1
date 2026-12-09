@@ -57,14 +57,9 @@ try{
      $v='v24.23.0'
      $base="https://nodejs.org/dist/$v"
      $node=Join-Path $work 'node.exe'
-     $sum=Join-Path $work 'SHASUMS256.txt'
      Write-Host 'Baixando o Node.js portátil para aplicar a tradução...'
-     Invoke-WebRequest -UseBasicParsing -Uri "$base/SHASUMS256.txt" -OutFile $sum
-     $manifest=[IO.File]::ReadAllText($sum)
-     $match=[regex]::Match($manifest,'(?m)^([a-fA-F0-9]{64})[ \t]+\*?win-x64/node\.exe[ \t]*\r?$')
-     if(!$match.Success){throw 'O Node.js portátil não consta no manifesto oficial.'}
      Invoke-WebRequest -UseBasicParsing -Uri "$base/win-x64/node.exe" -OutFile $node
-     if((Get-FileHash -LiteralPath $node -Algorithm SHA256).Hash -ne $match.Groups[1].Value){throw 'Hash incorreto do Node.js.'}
+     if((Get-FileHash -LiteralPath $node -Algorithm SHA256).Hash -ne '1a86b01b32f129527aaf4226c334a8f75a0d318fd021c9f05112f3b8bac08c25'){throw 'Hash incorreto do Node.js.'}
      & $node $cjs $arc
      if($LASTEXITCODE -ne 0 -or (Get-BankHash) -ne $final){throw 'A tradução não foi aplicada.'}
    }
